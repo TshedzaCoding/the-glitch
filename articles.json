@@ -66,12 +66,12 @@
 
 {
   "id": "avengers-doomsday-box-office-marvel-stakes",
-  "featured": true,
+  "featured": false,
   "frontPage": true,
   "category": "entertainment",
   "tag": "ENTERTAINMENT",
   "title": "Avengers: Doomsday Is Tracking for a $1 Billion Opening—Here’s What’s Really on the Line for Marvel",
-  "byline": "BY TM —29 NOVEMBER 2026",
+  "byline": "BY TM — 29 NOVEMBER 2026",
   "excerpt": "With a reported $400 million budget and a massive cast, Marvel’s first Avengers film in seven years needs a billion dollars just to break even—and early numbers say it might shatter records anyway.",
   "image": "images/avengers-doomsday.jpg",
   "pullQuote": "Doomsday isn't just trying to win December—it's trying to prove the Avengers name can still stop the world.",
@@ -83,6 +83,28 @@
     "If Doomsday actually clears $2 billion or more, it completely resets the narrative around 'superhero fatigue.' After a rocky few years of mixed reviews and streaming burnout, a mega-hit would prove that audiences still show up in droves when Marvel treats its movies like must-see events.",
     "It also locks in the runway for Avengers: Secret Wars in December 2027. By uniting the Avengers, the Fantastic Four, and the X-Men on screen together, a win here gives Marvel—and new Disney CEO Josh D'Amaro—the financial cushion to launch a full post-Multiverse era built around mutants and new teams.",
     "The flip side? If it opens huge and fades fast, Marvel's strategy of paying top dollar to bring back old favorites will look like a short-term sugar rush. Either way, December 18 is going to decide the next decade of blockbuster movies."
+  ]
+}, 
+
+{
+  "id": "dunesday-avengers-doomsday-vs-dune-part-three",
+  "featured": false,
+  "frontPage": true,
+  "category": "entertainment",
+  "tag": "ENTERTAINMENT",
+  "title": "‘Dunesday’ Explained: Why Avengers: Doomsday and Dune: Part Three Are Clashing on December 18",
+  "byline": "BY TM — 29 NOVEMBER 2026",
+  "excerpt": "Hollywood is getting its biggest box office collision since Barbenheimer—except this time, two massive sci-fi blockbusters are fighting over the exact same fans and screens.",
+  "image": "images/dunesday-showdown.jpg",
+  "pullQuote": "Barbenheimer worked because the two movies were total opposites. Dunesday is two heavyweight sci-fi giants stepping into the same ring.",
+  "body": [
+    "On December 18, movie theaters are bracing for a box office traffic jam fans are already calling 'Dunesday.' Marvel's Avengers: Doomsday and Denis Villeneuve's Dune: Part Three are opening on the exact same day—and neither studio is blinking.",
+    "Warner Bros. actually claimed the date first, locking in December 18 back in 2024 along with an exclusive three-week run on IMAX screens. When Disney later pushed Avengers: Doomsday out of its original May slot and dropped it right on top of Dune, the showdown was set.",
+    "Villeneuve isn't hiding his frustration. After his first two Dune films battled the pandemic and Hollywood strikes, he recently admitted he was 'deeply disappointed' to finally have a clear runway—only for Disney to park the biggest franchise in movie history on his doorstep. Moving wasn't an option without giving up IMAX.",
+    "That IMAX lock is turning Dunesday into a behind-the-scenes screen war. Dune: Part Three is already breaking IMAX pre-sale records, while Disney—locked out of US IMAX theaters at launch—is pushing Doomsday into its own large-screen format, Infinity Vision, alongside 4DX and ScreenX.",
+    "Everyone is comparing this to 2023's Barbenheimer, but there is one big difference. Barbie and Oppenheimer pulled in totally different crowds who turned it into a fun double feature. Doomsday and Dune: Part Three are both huge, expensive sci-fi epics chasing the exact same audience.",
+    "Even so, theaters are the real winners. Early forecasts put Doomsday at $370 million to $400 million in North America and Dune: Part Three at $85 million to $100 million—meaning one weekend could bring in nearly $500 million combined, with Florence Pugh casually starring in both.",
+    "Whether fans actually pull off a five-hour sci-fi double feature or split their tickets over the holidays, December 18 is shaping up to be the biggest test of movie theater hype in years."
   ]
 }
  
