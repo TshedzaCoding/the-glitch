@@ -1,6 +1,7 @@
 [
  {
     "id": "gta-vi-4-billion-launch",
+    "date": "2026-11-25",
     "featured": true,
     "frontPage": true,
     "category": "gaming",
@@ -22,6 +23,7 @@
 
   {
   "id": "anthropic-record-ipo-ai-bubble",
+  "date": "2026-11-29",
   "featured": false,
   "frontPage": true,
   "category": "tech",
@@ -44,6 +46,7 @@
 
 {
   "id": "why-laptops-phones-getting-expensive-2026",
+  "date": "2026-11-29T22:10",
   "featured": false,
   "frontPage": true,
   "category": "tech",
@@ -66,6 +69,7 @@
 
 {
   "id": "avengers-doomsday-box-office-marvel-stakes",
+  "date": "2026-11-29",
   "featured": false,
   "frontPage": true,
   "category": "entertainment",
@@ -88,6 +92,7 @@
 
 {
   "id": "dunesday-avengers-doomsday-vs-dune-part-three",
+  "date": "2026-11-29T22:11",
   "featured": false,
   "frontPage": true,
   "category": "entertainment",

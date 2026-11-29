@@ -112,11 +112,15 @@ function renderSearch(query) {
     : `<p class="excerpt">No stories found for "${query}".</p>`;
 }
 
-// Initial Fetch
+// Initial Fetch (Sorted Newest First)
 async function initStories() {
   if (!leadContainer || !secondaryContainer) return;
   const res = await fetch("articles.json");
-  allArticles = await res.json();
+  const data = await res.json();
+
+  // Sort newest date to the top
+  allArticles = data.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
+
   renderFrontPage();
 }
 
