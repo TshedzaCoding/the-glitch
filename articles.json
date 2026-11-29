@@ -2,7 +2,7 @@
  {
     "id": "gta-vi-4-billion-launch",
     "date": "2026-11-25",
-    "featured": false,
+    "featured": true,
     "frontPage": true,
     "category": "gaming",
     "tag": "GAMING",
@@ -138,7 +138,7 @@
 {
   "id": "beauty-is-pain-womens-perspective-2026",
   "date": "2026-11-29T22:45",
-  "featured": true,
+  "featured": false,
   "frontPage": true,
   "category": "reviews",
   "tag": "REVIEWS",
