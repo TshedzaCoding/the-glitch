@@ -139,7 +139,7 @@
   "id": "beauty-is-pain-womens-perspective-2026",
   "date": "2026-11-29T22:45",
   "featured": false,
-  "frontPage": true,
+  "frontPage": false,
   "category": "reviews",
   "tag": "REVIEWS",
   "title": "Red Eyes, Sore Scalps, and the Truth About What Women Go Through to Look Good",
@@ -177,6 +177,28 @@
     "It is also noticeably heavier and chunkier in your hand when closed. And because the outer screen is short and wide, typing a quick text often feels like a two-handed job instead of an effortless thumb scroll.",
     "That brings up the big question: are traditional slab phones still OP? Honestly, yes. A standard glass rectangle gives you better cameras, thinner pockets, longer battery peace of mind, and zero software weirdness—for roughly half the price.",
     "The iPhone Duo proves foldables are no longer a gimmick, and Apple's entry will definitely push more developers to take them seriously. Still, foldables aren't killing the classic slab phone anytime soon—they are just carving out a luxury lane for people who want a tablet in their jeans."
+  ]
+}, 
+
+{
+  "id": "ai-slop-crisis-gaming-2026",
+  "date": "2026-11-30T12:37",
+  "featured": false,
+  "frontPage": true,
+  "category": "gaming",
+  "tag": "GAMING",
+  "title": "The ‘AI Slop’ Crisis in Gaming: Why Even the Creator of Atari’s E.T. Is Sounding the Alarm",
+  "byline": "BY TM — 30 NOVEMBER 2026",
+  "excerpt": "With 40% of developers now using generative AI and digital storefronts drowning in low-effort releases, gaming veterans are warning that history might be repeating itself.",
+  "image": "images/ai-slop-gaming.jpg",
+  "pullQuote": "AI makes it faster than ever to ship a game—which is a huge problem when digital shelves are already buried in half-baked ones.",
+  "body": [
+    "Scroll through a digital game store right now and you will probably spot it within seconds: cheap, rushed games packed with weird AI art, robotic dialogue, and copy-pasted levels. Gamers have a blunt name for it—'AI slop'—and in November 2026, it became the biggest debate in the industry.",
+    "The numbers show just how fast the shift is happening. According to the latest Game Developers Conference (GDC) State of the Game Industry report, 40% of developers now use generative AI tools at work, up from 36% last year. Yet 55% of those same developers say AI is actually having a negative impact on gaming, with only 8% calling it positive.",
+    "The warning got even louder when Howard Scott Warshaw spoke up. Warshaw is the developer behind the infamous 1982 Atari 2600 game E.T. the Extra-Terrestrial—a rushed release widely blamed for helping trigger the 1983 video game crash.",
+    "Speaking in November, Warshaw compared today's flood of AI-generated games to the exact mess that nearly killed gaming forty years ago. Back then, stores were stuffed with terrible, hastily made cartridges that buried good games and made players lose trust. Today, the shelves are digital, but the problem is the same: AI speeds up coding, and with that speed comes sloppiness.",
+    "Big publishers are split on what to do next. On November 19, Ubisoft doubled down by launching Motherbrain, a dedicated generative AI subsidiary building 'smart NPCs with memory' and AI game masters—even as the company cut roughly 1,100 staff over the past six months. Meanwhile, rivals like Take-Two have publicly pushed back, refusing to put generative AI characters in GTA VI.",
+    "Unlike 1983, video games aren't going to vanish—the industry is way too big for a total collapse. Still, for indie studios fighting to get noticed and players tired of digging through junk to find something worth buying, the AI slop wave is already changing how games get made and discovered."
   ]
 }
  
